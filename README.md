@@ -1,2 +1,2 @@
 # sammyhelloworld
-Simple python protect
+Simple python project
